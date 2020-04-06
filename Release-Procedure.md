@@ -1,5 +1,3 @@
-# Release Procedure
-
 Example for a 0.10 release based on Gluon v2018.2
 
 ### 0. Pre-Build
